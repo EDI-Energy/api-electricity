@@ -1,0 +1,15 @@
+components:
+  schemas:
+    commandControlsID:
+      required:
+      - locationId
+      - commandControls
+      type: object
+      properties:
+        locationId:
+          oneOf:
+            - $ref: './../identifier/srId.yaml#/components/schemas/srId'
+            - $ref: './../identifier/neloId.yaml#/components/schemas/neloId'
+        commandControls:
+          $ref: './commandControls.yaml#/components/schemas/commandControls'
+

@@ -1,0 +1,14 @@
+components:
+  schemas:
+    unmeasuredMeterLocation:
+      required:
+      - meterLocationMeasuringPointOperators
+      - identifierMeterLocation
+      type: object
+      x-Translation:
+        de: "Pauschale (umgemessene) Messlokation"
+      properties:
+        identifierMeterLocation:
+          $ref: './../identifier/meloId.yaml#/components/schemas/meloId'
+        meterLocationMeasuringPointOperators:
+          $ref: './meterLocationMeasuringPointOperators.yaml#/components/schemas/meterLocationMeasuringPointOperators'

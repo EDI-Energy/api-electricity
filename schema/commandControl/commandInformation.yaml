@@ -1,0 +1,12 @@
+components:
+  schemas:
+    commandInformation:
+      required:
+      - commandInformation
+      - partnerId
+      type: object
+      properties:
+        commandInformation:
+          $ref: './commandControls.yaml#/components/schemas/commandControls'
+        partnerId:
+          $ref: './../identifier/marketPartnerId.yaml#/components/schemas/marketPartnerId'

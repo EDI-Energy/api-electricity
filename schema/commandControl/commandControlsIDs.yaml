@@ -1,0 +1,7 @@
+components:
+  schemas:
+     commandControlsIDs:
+      type: array
+      description: "Mehrere Steuerbefehle auf Ebene der Netzlokation oder Steuerbaren Ressource"
+      items:
+        $ref: './commandControlsID.yaml#/components/schemas/commandControlsID'

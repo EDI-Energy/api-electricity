@@ -1,0 +1,8 @@
+components:
+  schemas:
+    commandLimitation:
+      type: string
+      description: "Status des Steuerbefehls, dass keine Einschränkung zum angegebenen Zeitpunkt mehr gilt"
+      example: "noLimitation"
+      enum:
+      - noLimitation

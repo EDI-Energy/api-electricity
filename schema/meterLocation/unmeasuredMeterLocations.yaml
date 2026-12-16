@@ -1,0 +1,8 @@
+components:
+  schemas:
+     unmeasuredMeterLocations:
+      type: array
+      x-Translation:
+        de: "Pauschale (umgemessene) Messlokationen"
+      items:
+        $ref: './unmeasuredMeterLocation.yaml#/components/schemas/unmeasuredMeterLocation'

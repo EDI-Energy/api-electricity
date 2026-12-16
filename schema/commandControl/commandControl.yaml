@@ -1,0 +1,71 @@
+components:
+  schemas:
+    commandControl:
+      required:
+      - executionTimeFrom
+      type: object
+      properties:
+        executionTimeFrom:
+          $ref: './../dateAndTime/dateTime.yaml#/components/schemas/dateTime'
+        commandLimitation.yaml:
+          $ref: './commandLimitation.yaml#/components/schemas/commandLimitation'
+        maximumPowerValueProductionWatt:
+          $ref: './maximumPowerValue.yaml#/components/schemas/maximumPowerValue'
+        maximumPowerValueProductionPercent:
+          $ref: './../percentLessHundred.yaml#/components/schemas/percentLessHundred'
+        maximumPowerValueConsumptionWatt:
+          $ref: './maximumPowerValue.yaml#/components/schemas/maximumPowerValue'
+        maximumPowerValueConsumptionPercent:
+          $ref: './../percentLessHundred.yaml#/components/schemas/percentLessHundred'
+      allOf:
+        # Optionales Paket Erzeugung
+        - oneOf:
+          - required:
+            - maximumPowerValueProductionWatt
+          - required:
+            - maximumPowerValueProductionPercent
+          - not:
+        # Erlaubt, dass im Paket Erzeugung keine Werte gesetzt werden, wenn im Paket Verbrauch Werte gesetzt werden
+            anyOf:
+              - required:
+                - maximumPowerValueProductionWatt
+              - required:
+                - maximumPowerValueProductionPercent
+        # Optionales Paket Verbrauch
+        - oneOf:
+          - required:
+            - maximumPowerValueConsumptionWatt
+          - required:
+            - maximumPowerValueConsumptionPercent
+          - not:
+        # Erlaubt, dass im Paket Verbrauch keine Werte gesetzt werden, wenn im Paket Erzeugung Werte gesetzt werden
+            anyOf:
+              - required:
+                - maximumPowerValueConsumptionWatt
+              - required:
+                - maximumPowerValueConsumptionPercent
+        # Entweder Leistungsbegrenzung oder commandLimitation
+        - oneOf:
+            # Mindestens eine Leistungsangabe vorhanden
+            - anyOf:
+                - required:
+                    - maximumPowerValueProductionWatt
+                - required:
+                    - maximumPowerValueProductionPercent
+                - required:
+                    - maximumPowerValueConsumptionWatt
+                - required:
+                    - maximumPowerValueConsumptionPercent
+            # Alternativ commandLimitation ohne Leistungsangaben
+            - required:
+                - commandLimitation
+              not:
+                anyOf:
+                  - required:
+                      - maximumPowerValueProductionWatt
+                  - required:
+                      - maximumPowerValueProductionPercent
+                  - required:
+                      - maximumPowerValueConsumptionWatt
+                  - required:
+                      - maximumPowerValueConsumptionPercent

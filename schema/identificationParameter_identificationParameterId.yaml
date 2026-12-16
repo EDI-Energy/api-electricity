@@ -1,0 +1,21 @@
+components:
+  schemas:
+    identificationParameter_identificationParameterId:
+      type: object
+      x-Translation:
+        de: "Identfikationsparameter IDs"
+      properties:
+        marketLocationId:
+          $ref: './identifier/maloId.yaml#/components/schemas/maloId'
+        marketTranchesIds:
+          $ref: './identifier/maloIds.yaml#/components/schemas/maloIds'
+        meterLocationsIds:
+          $ref: './identifier/meloIds.yaml#/components/schemas/meloIds'
+        networkLocationIds:
+          $ref: './identifier/neloIds.yaml#/components/schemas/neloIds'  
+        locationBundleId:
+          $ref: './identifier/locationBundleId.yaml#/components/schemas/locationBundleId'
+        meterNumbers:
+          $ref: './identifier/meterNumbers.yaml#/components/schemas/meterNumbers'
+        customerNumber:
+          $ref: './customerNumber.yaml#/components/schemas/customerNumber'

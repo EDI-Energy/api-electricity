@@ -1,0 +1,8 @@
+components:
+  schemas:
+    marketLocationMeasuringPointOperators:
+      type: array
+      x-Translation:
+        de: "Messstellenbetreiber an der Marktlokation"
+      items:
+        $ref: './marketLocationMeasuringPointOperator.yaml#/components/schemas/marketLocationMeasuringPointOperator'

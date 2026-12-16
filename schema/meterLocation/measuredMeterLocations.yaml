@@ -1,0 +1,8 @@
+components:
+  schemas:
+     measuredMeterLocations:
+      type: array
+      x-Translation:
+        de: "Gemessene Messlokationen"
+      items:
+        $ref: './measuredMeterLocation.yaml#/components/schemas/measuredMeterLocation'

@@ -1,0 +1,8 @@
+components:
+  schemas:
+      name:
+        oneOf:
+            - $ref: './naturalPersonName.yaml#/components/schemas/naturalPersonName'
+            - $ref: './legalPersonName.yaml#/components/schemas/legalPersonName'
+        x-Translation:
+          de: "Name" 

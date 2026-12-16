@@ -1,0 +1,8 @@
+components:
+  schemas:
+    neloIds:
+      type: array
+      x-Translation:
+        de: "Netzlokations-IDs"
+      items:
+        $ref: './neloId.yaml#/components/schemas/neloId'

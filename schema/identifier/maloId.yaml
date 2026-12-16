@@ -1,0 +1,9 @@
+components:
+  schemas:
+    maloId:
+      pattern: ^[1-9]\d{10}$
+      type: string
+      description: "Identifiziert die Marktlokation oder Tranche mittels einer eindeutigen ID"
+      x-Translation:
+        de: "Marktlokations-ID"
+      example: "57685676748"

@@ -1,0 +1,7 @@
+components:
+  schemas:
+    maximumPowerValue:
+      type: string
+      pattern: \d
+      description: "maximaler Leistungswert in Watt"
+      example: "4200"

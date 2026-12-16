@@ -1,0 +1,7 @@
+components:
+  schemas:
+     commandControls:
+      type: array
+      description: "Steuerbefehl auf Ebene der Netzlokation oder Steuerbaren Ressource"
+      items:
+        $ref: './commandControl.yaml#/components/schemas/commandControl'
