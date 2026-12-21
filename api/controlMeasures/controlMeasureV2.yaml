@@ -96,7 +96,7 @@ paths:
         content:
          application/json:
            schema:
-             $ref: '../../schema/commandControl/preliminaryResultControlMeasures.yaml#/components/schemas/preliminaryResultControlMeasures'
+             $ref: '../../schema/commandControl/resultControlMeasures.yaml#/components/schemas/resultControlMeasures'
       responses:
         '202':
           description: accepted
